@@ -45,7 +45,7 @@
     "react-intl": "6.6.2"
   },
   "devDependencies": {
-    "@strapi/admin": "5.23.3",
+    "@strapi/admin": "5.33.3",
     "@strapi/strapi": "5.23.3",
     "eslint-config-custom": "5.23.3",
     "react": "18.3.1",
