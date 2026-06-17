@@ -77,7 +77,7 @@
     "lodash": "4.17.21",
     "mime-types": "2.1.35",
     "prop-types": "^15.8.1",
-    "qs": "6.11.1",
+    "qs": "6.15.2",
     "react-dnd": "16.0.1",
     "react-intl": "6.6.2",
     "react-query": "3.39.3",
@@ -88,7 +88,7 @@
     "zod": "3.25.67"
   },
   "devDependencies": {
-    "@strapi/admin": "5.23.3",
+    "@strapi/admin": "5.33.3",
     "@strapi/types": "5.23.3",
     "@testing-library/dom": "10.1.0",
     "@testing-library/react": "15.0.7",
