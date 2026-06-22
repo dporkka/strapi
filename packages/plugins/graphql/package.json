@@ -73,7 +73,7 @@
     "pluralize": "8.0.0"
   },
   "devDependencies": {
-    "@strapi/strapi": "5.23.3",
+    "@strapi/strapi": "5.37.0",
     "@strapi/types": "5.23.3",
     "@types/graphql-depth-limit": "1.1.5",
     "@types/koa-bodyparser": "4.3.12",
